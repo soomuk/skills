@@ -11,6 +11,7 @@
 | 스킬 | 하는 일 | 저장소 |
 |---|---|---|
 | 미술품 판독 노트 | 미술품 사진을 세부까지 판독해 크롭·용어 각주를 붙인 HTML 노트로 정리(연구·교육용, 상업 거래 사용 금지) | [soomuk/art-analysis](https://github.com/soomuk/art-analysis) |
+| 공안 점검 | 공안(화두)에 직접 답하면 어디에 걸렸는지 점검하고 다시 의심하도록 되돌려 줌(하루 두 번, 참구 노트 HTML, 인가하지 않음) · 제작 한민수(동명대) | [soomuk/gongan-check](https://github.com/soomuk/gongan-check) |
 | 불교학 학술지 편집검토 | 불교학 학술지 29종 규정으로 원고를 점검해 편집점검보고서(.docx) 작성 | [soomuk/k-buddhist-journal](https://github.com/soomuk/k-buddhist-journal) |
 
 ---

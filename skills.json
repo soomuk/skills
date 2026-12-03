@@ -6,7 +6,7 @@
     "org": "제작 한민수(동명대), 진영아(신라대)",
     "github": "https://github.com/soomuk",
     "license": "MIT",
-    "license_note": "미술품 판독 스킬 CC BY-NC-SA 4.0 · 판독 노트 CC BY-NC-ND 4.0\n편집 스킬 MIT · 학술지 투고규정은 각 학회 소유"
+    "license_note": "미술품 판독 스킬 CC BY-NC-SA 4.0 · 판독 노트 CC BY-NC-ND 4.0\n공안 점검 스킬 CC BY-NC-SA 4.0 · 원문 CBETA 외\n편집 스킬 MIT · 학술지 투고규정은 각 학회 소유"
   },
   "common_steps": [
     {
@@ -44,6 +44,38 @@
       ],
       "note": "연구·교육용입니다.\n감정서가 아니며 매매·경매·감정 등 상업 거래에 쓸 수 없습니다.\n진위가 의심되면 기준작 비교 장을 붙이되 결론은 '추정'으로만 적습니다.",
       "extra": null
+    },
+    {
+      "id": "gongan-check",
+      "name": "공안 점검",
+      "skill_name": "soomuk-gongan-check",
+      "tagline": "공안에 직접 답하면 어디에 걸렸는지 짚고, 다시 의심하도록 물음을 되돌려 줍니다.",
+      "flow": "불러오기 → 자기소개 → 공안 고르기 → 한 마디 답 → 점검(하루 두 번) → 참구 노트(HTML)",
+      "repo": "https://github.com/soomuk/gongan-check",
+      "install_prompt": "https://github.com/soomuk/gongan-check 저장소의 soomuk-gongan-check 스킬을 설치해줘",
+      "invoke": "/soomuk-gongan-check",
+      "zip": "https://github.com/soomuk/gongan-check/raw/main/dist/soomuk-gongan-check.zip",
+      "claude_code": [
+        "/plugin marketplace add soomuk/gongan-check",
+        "/plugin install soomuk-gongan-check@soomuk"
+      ],
+      "examples": [
+        "공안 점검을 시작하고 싶습니다. 저는 회사 다니는 40대이고 명상 앱으로 하루 10분씩 앉습니다. 화두는 처음이고, 어려운 물음을 만나면 보통 책부터 찾아봅니다.",
+        "조주 무자에 답해 볼게요. 無!"
+      ],
+      "note": "제작 한민수(동명대) · 스킬 CC BY-NC-SA 4.0 · 원문 CBETA·SAT·韓佛全\n불러오면 먼저 짧은 자기소개를 청하고, 그에 맞는 공안을 권합니다.\n공부를 돕는 도구일 뿐 인가하지 않습니다. 점검은 하루 두 번까지입니다.\n자료 폴더가 함께 있어야 하므로 zip으로 올려 주세요.",
+      "extra": {
+        "title": "수록 공안 210개",
+        "items": [
+          "무문관 48칙",
+          "벽암록 100칙",
+          "종용록 100칙",
+          "(겹치는 칙을 합쳐 203개)",
+          "이뭣고(是甚麼)",
+          "父母未生前 本來面目",
+          "喫茶去 · 板齒生毛 · 東山水上行 · 婆子燒庵 · 西江水"
+        ]
+      }
     },
     {
       "id": "k-buddhist-journal",
